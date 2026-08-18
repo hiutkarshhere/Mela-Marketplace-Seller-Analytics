@@ -1,8 +1,6 @@
 # Mela — Seller Marketplace Analytics & Churn Prediction
 
-**Project 4 of 5.** The first three projects in this series all look at the
-demand side (buyer funnels, buyer retention). This one flips to the supply
-side — seller onboarding, GMV composition, category economics, and a churn
+This Project Focuses on the supply side of marketplace — seller onboarding, GMV composition, category economics, and a churn
 risk model — because a marketplace like Meesho or Flipkart Marketplace has
 a whole second business problem that buyer-side analytics never touches:
 sellers *are* the inventory, and losing one costs more than losing a
