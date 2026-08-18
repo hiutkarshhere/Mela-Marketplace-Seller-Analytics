@@ -1,0 +1,10 @@
+feature,information_value,strength
+Orders (last 3mo),1.5241,Suspiciously strong (check for leakage)
+GMV (last 3mo),0.5298,Suspiciously strong (check for leakage)
+Order Trend (Jun vs Apr-May avg),0.216,Medium
+% Months Active,0.2152,Medium
+Tenure,0.2034,Medium
+City Tier,0.089,Weak
+Acquisition Source,0.0478,Weak
+Seller Type,0.019,Not useful
+Avg Return Rate,0.0101,Not useful
